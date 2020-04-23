@@ -1,0 +1,38 @@
+# 为什么拒绝在华为设备上运行
+
+首先，作为应用的开发者与软件著作权完全所有人，我想我拥有拒绝某一型号设备使用的权利，而无需给出任何理由。为了避免误会，这个页面依然会做出一些肤浅的解释。
+
+> 我不是律师，也没有专业的律师给我建议。我不是自媒体，在舆论上没有任何影响力。因此，下面的所有内容都收集自互联网，我无法保证下列信息的真实性、准确性、完整性。此处没有任何关于下列信息是正确的担保或暗示。您应当始终全面地看待问题、明辨是非。**任何个人、组织、团体不应当将下面信息视为我对华为的诋毁或污蔑；严禁以任何形式转载；严禁断章取义地传播。** 我只是一个普通的群众，我没有那个能力去彻查某一事情的真相，但这不妨碍我表达一下个人的看法。
+
+> 再次声明！我不保证下列信息是否客观，亦不保证华为方面的过错是否被夸大或是捏造。
+
+华为是一个伟大的公司 [doge]
+
+
+## 251 事件 
+
+概览：[Wikipedia](https://zh.wikipedia.org/wiki/%E8%8F%AF%E7%82%BA251%E4%BA%8B%E4%BB%B6)，[百度百科](https://baike.baidu.com/item/%E6%9D%8E%E6%B4%AA%E5%85%83/24178920?fr=aladdin)
+
+[人民网：华为的回应不是“法治”，而是以势压人](http://yuqing.people.com.cn/n1/2019/1203/c209043-31487738.html)（原文已删除，备份见[Archive](https://web.archive.org/web/20191204063655/http://yuqing.people.com.cn/n1/2019/1203/c209043-31487738.html)）
+
+![](https://raw.githubusercontent.com/wiki/liangchenhe55/wear-gallery/imgs/hw_251.jpg)
+
+## 混用闪存
+
+概览：[Wikipedia](https://zh.wikipedia.org/wiki/%E5%AF%B9%E5%8D%8E%E4%B8%BA%E7%9A%84%E4%BA%89%E8%AE%AE#%E4%BA%A7%E5%93%81%E5%93%81%E8%B4%A8)，[知乎-华为P10闪存门事件全记录](https://zhuanlan.zhihu.com/p/26508723)（[Archive](https://web.archive.org/web/20191208025921/https://zhuanlan.zhihu.com/p/26508723)备份）
+
+## Mate 20 Pro 屏幕发绿
+
+概览：[Wikipedia](https://zh.wikipedia.org/wiki/%E5%AF%B9%E5%8D%8E%E4%B8%BA%E7%9A%84%E4%BA%89%E8%AE%AE#%E4%BA%A7%E5%93%81%E5%93%81%E8%B4%A8)，[百度百科](https://baike.baidu.com/item/%E5%8D%8E%E4%B8%BA%E7%BB%BF%E5%B1%8F%E9%97%A8/23127132?fr=aladdin)
+
+前期不承认，后期已承认并换货。
+
+## 2020 发布会地图争议区域缺失
+
+概览：[Wikipedia](https://zh.wikipedia.org/wiki/%E5%AF%B9%E5%8D%8E%E4%B8%BA%E7%9A%84%E4%BA%89%E8%AE%AE#%E6%94%BF%E6%B2%BB%E4%BA%89%E8%AE%AE)，[知乎-如何看待华为在2020年发布会上关于地图的事情？](https://www.zhihu.com/question/374722202)
+
+在问题曝光后始终（有可能是过了很长时间后）都没有正面回应，且试图控制热度。其他犯了类似错误的团队哪怕及时道歉都被揪着不放。
+
+## 水军问题
+
+【此问题缺乏较为可靠的来源，不再展开】
