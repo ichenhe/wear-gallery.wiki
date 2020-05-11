@@ -36,3 +36,9 @@
 ## 水军问题
 
 【此问题缺乏较为可靠的来源，不再展开】
+
+## 华为搜索无视业界协议
+
+概述：华为旗下公司的爬虫蓄意隐藏自身，模拟为常规用户抓取页面，忽略业界普遍遵守的 `Robots.txt` 协议，高频进行暴力抓取，给服务器带来巨大负载。
+
+详情见[蓝点网的推送](https://mp.weixin.qq.com/s?__biz=MzA3MjUzNzE1OA==&mid=2247492008&idx=1&sn=78338204cbb1d59a13dc9d5c6d421568)（[Archive](https://web.archive.org/web/20200511142448/https://mp.weixin.qq.com/s?__biz=MzA3MjUzNzE1OA==&mid=2247492008&idx=1&sn=78338204cbb1d59a13dc9d5c6d421568)备份）
